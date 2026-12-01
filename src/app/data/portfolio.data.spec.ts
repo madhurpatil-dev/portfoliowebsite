@@ -16,8 +16,10 @@ describe('portfolio content', () => {
     }
   });
 
-  it('features One Stop Tools first', () => {
-    expect(projects[0].title).toBe('One Stop Tools');
+  it('features EverydayStack first', () => {
+    expect(projects[0].title).toBe('EverydayStack');
+    expect(projects[0].description).toBe('Practical tools for everyday life.');
+    expect(projects[0].href).toBe('https://everydaystack.netlify.app/');
     expect(projects[0].index).toBe('01');
   });
 });
