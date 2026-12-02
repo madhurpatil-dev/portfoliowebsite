@@ -264,9 +264,9 @@ export const projects: readonly Project[] = [
     tags: ['Angular', 'TypeScript', 'LaTeX', 'WebAssembly'],
     image: 'assets/Images/resume-latex-studio.svg',
     imageAlt: 'Resume document and LaTeX code preview for Resume LaTeX Studio',
-    previewLabel: 'View Resume LaTeX Studio on GitHub',
-    href: 'https://github.com/madhurpatil-dev/resume-latex-studio',
-    action: 'View on GitHub',
+    previewLabel: 'Visit Resume LaTeX Studio',
+    href: 'https://resumelatex.netlify.app/',
+    action: 'Visit project',
   },
 ];
 

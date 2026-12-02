@@ -23,10 +23,10 @@ describe('portfolio content', () => {
     expect(projects[0].index).toBe('01');
   });
 
-  it('includes Resume LaTeX Studio with its source repository', () => {
+  it('links Resume LaTeX Studio to its live website', () => {
     const project = projects.find(({ title }) => title === 'Resume LaTeX Studio');
 
-    expect(project?.href).toBe('https://github.com/madhurpatil-dev/resume-latex-studio');
+    expect(project?.href).toBe('https://resumelatex.netlify.app/');
     expect(project?.image).toBe('assets/Images/resume-latex-studio.svg');
   });
 });
