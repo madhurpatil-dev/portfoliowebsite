@@ -254,6 +254,20 @@ export const projects: readonly Project[] = [
     href: 'https://versionwatch.netlify.app/',
     action: 'Visit project',
   },
+  {
+    index: '08',
+    kicker: 'CAREER TOOLS',
+    format: 'WEB APPLICATION',
+    title: 'Resume LaTeX Studio',
+    description:
+      'A privacy-focused browser app for creating, editing, and compiling LaTeX resumes to PDF, with resume data kept on the user’s device.',
+    tags: ['Angular', 'TypeScript', 'LaTeX', 'WebAssembly'],
+    image: 'assets/Images/resume-latex-studio.svg',
+    imageAlt: 'Resume document and LaTeX code preview for Resume LaTeX Studio',
+    previewLabel: 'View Resume LaTeX Studio on GitHub',
+    href: 'https://github.com/madhurpatil-dev/resume-latex-studio',
+    action: 'View on GitHub',
+  },
 ];
 
 export const education: readonly Education[] = [
