@@ -240,6 +240,20 @@ export const projects: readonly Project[] = [
     action: 'Visit project',
     compact: true,
   },
+  {
+    index: '07',
+    kicker: 'SOFTWARE LIFECYCLE',
+    format: 'WEB APPLICATION',
+    title: 'Software Lifecycle Explorer',
+    description:
+      'A responsive catalog for exploring current software versions, LTS releases, support timelines, and end-of-life dates.',
+    tags: ['Angular', 'TypeScript', 'Netlify Functions'],
+    image: 'assets/Images/software-lifecycle.svg',
+    imageAlt: 'Illustrated software release catalog for the Software Lifecycle Explorer',
+    previewLabel: 'Visit the Software Lifecycle Explorer',
+    href: 'https://versionwatch.netlify.app/',
+    action: 'Visit project',
+  },
 ];
 
 export const education: readonly Education[] = [
