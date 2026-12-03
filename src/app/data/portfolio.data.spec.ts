@@ -5,7 +5,7 @@ describe('portfolio content', () => {
   it('contains every existing portfolio entry', () => {
     expect(skillGroups).toHaveLength(4);
     expect(experience).toHaveLength(4);
-    expect(projects).toHaveLength(8);
+    expect(projects).toHaveLength(9);
     expect(education).toHaveLength(3);
   });
 
@@ -28,5 +28,13 @@ describe('portfolio content', () => {
 
     expect(project?.href).toBe('https://resumelatex.netlify.app/');
     expect(project?.image).toBe('assets/Images/resume-latex-studio.svg');
+  });
+
+  it('links Guardian Card to its source repository', () => {
+    const project = projects.find(({ title }) => title === 'Guardian Card');
+
+    expect(project?.href).toBe('https://github.com/madhurpatil-dev/guardian-card');
+    expect(project?.image).toBe('assets/Images/guardian-card.svg');
+    expect(project?.tags).toContain('Angular');
   });
 });

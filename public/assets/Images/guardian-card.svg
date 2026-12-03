@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" fill="none">
+  <rect width="900" height="600" rx="28" fill="#EEF4FF" />
+  <circle cx="777" cy="93" r="172" fill="#DCE8FF" />
+  <circle cx="110" cy="537" r="160" fill="#E0E9FF" />
+  <rect x="119" y="77" width="662" height="444" rx="22" fill="#fff" stroke="#D6E0F0" stroke-width="3" />
+  <path d="M141 99a22 22 0 0 1 22-22h574a22 22 0 0 1 22 22v53H141V99Z" fill="#2458C6" />
+  <rect x="167" y="101" width="25" height="25" rx="8" fill="#fff" />
+  <path d="M179.5 106v15M172 113.5h15" stroke="#2458C6" stroke-width="3" stroke-linecap="round" />
+  <text x="204" y="120" fill="#fff" font-family="Arial, sans-serif" font-size="18" font-weight="700">GUARDIAN CARD</text>
+  <text x="167" y="187" fill="#65748D" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">EMERGENCY INFORMATION</text>
+  <circle cx="201" cy="239" r="25" fill="#EAF0FF" />
+  <path d="M201 228v22M190 239h22" stroke="#315FC5" stroke-width="4" stroke-linecap="round" />
+  <rect x="244" y="216" width="191" height="13" rx="6.5" fill="#273750" />
+  <rect x="244" y="239" width="147" height="8" rx="4" fill="#AEBBD0" />
+  <text x="167" y="298" fill="#67768D" font-family="Arial, sans-serif" font-size="12" font-weight="700">ALLERGIES</text>
+  <rect x="167" y="311" width="247" height="8" rx="4" fill="#C5CFDE" />
+  <text x="167" y="356" fill="#67768D" font-family="Arial, sans-serif" font-size="12" font-weight="700">EMERGENCY CONTACT</text>
+  <rect x="167" y="369" width="176" height="8" rx="4" fill="#8998AE" />
+  <rect x="167" y="388" width="211" height="8" rx="4" fill="#C5CFDE" />
+  <rect x="522" y="187" width="191" height="191" rx="14" fill="#fff" stroke="#DDE5F1" stroke-width="2" />
+  <g fill="#20314C">
+    <path d="M541 206h52v52h-52zM549 214v36h36v-36zM557 222h20v20h-20z"/>
+    <path d="M642 206h52v52h-52zM650 214v36h36v-36zM658 222h20v20h-20z"/>
+    <path d="M541 307h52v52h-52zM549 315v36h36v-36zM557 323h20v20h-20z"/>
+    <path d="M605 206h10v10h-10zM615 226h10v10h-10zM605 246h10v10h-10zM625 256h10v10h-10zM605 276h10v10h-10zM625 286h10v10h-10zM645 276h10v10h-10zM665 276h10v10h-10zM605 306h10v10h-10zM625 316h10v10h-10zM645 306h10v10h-10zM665 326h10v10h-10zM685 306h10v10h-10zM605 336h10v10h-10zM625 346h10v10h-10zM665 346h10v10h-10z"/>
+  </g>
+  <text x="555" y="408" fill="#64738B" font-family="Arial, sans-serif" font-size="11" font-weight="600">SCAN FOR SELECTED DETAILS</text>
+  <rect x="596" y="445" width="117" height="36" rx="18" fill="#E9F0FF" />
+  <circle cx="615" cy="463" r="5" fill="#36A56D" />
+  <text x="629" y="467" fill="#41608F" font-family="Arial, sans-serif" font-size="11" font-weight="600">PRIVATE BY DESIGN</text>
+</svg>
