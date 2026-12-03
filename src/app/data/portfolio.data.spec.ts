@@ -30,11 +30,11 @@ describe('portfolio content', () => {
     expect(project?.image).toBe('assets/Images/resume-latex-studio.svg');
   });
 
-  it('links SafeReach to its source repository', () => {
-    const project = projects.find(({ title }) => title === 'SafeReach');
+  it('links Guardian Card to its source repository', () => {
+    const project = projects.find(({ title }) => title === 'Guardian Card');
 
-    expect(project?.href).toBe('https://github.com/madhurpatil-dev/safe-reach');
-    expect(project?.image).toBe('assets/Images/safe-reach.svg');
+    expect(project?.href).toBe('https://github.com/madhurpatil-dev/guardian-card');
+    expect(project?.image).toBe('assets/Images/guardian-card.svg');
     expect(project?.tags).toContain('Angular');
   });
 });
