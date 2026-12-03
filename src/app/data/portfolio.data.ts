@@ -268,6 +268,20 @@ export const projects: readonly Project[] = [
     href: 'https://resumelatex.netlify.app/',
     action: 'Visit project',
   },
+  {
+    index: '09',
+    kicker: 'PERSONAL SAFETY',
+    format: 'WEB APPLICATION',
+    title: 'SafeReach',
+    description:
+      'A privacy-focused emergency card app for sharing selected medical and contact details by QR code, printing a card, and saving an encrypted copy on-device.',
+    tags: ['Angular', 'TypeScript', 'Web Crypto'],
+    image: 'assets/Images/safe-reach.svg',
+    imageAlt: 'Illustration of the SafeReach emergency card and QR code',
+    previewLabel: 'View SafeReach on GitHub',
+    href: 'https://github.com/madhurpatil-dev/safe-reach',
+    action: 'View on GitHub',
+  },
 ];
 
 export const education: readonly Education[] = [
