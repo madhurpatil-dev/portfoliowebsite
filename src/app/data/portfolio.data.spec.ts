@@ -5,7 +5,7 @@ describe('portfolio content', () => {
   it('contains every existing portfolio entry', () => {
     expect(skillGroups).toHaveLength(4);
     expect(experience).toHaveLength(4);
-    expect(projects).toHaveLength(9);
+    expect(projects).toHaveLength(8);
     expect(education).toHaveLength(3);
   });
 
@@ -30,11 +30,15 @@ describe('portfolio content', () => {
     expect(project?.image).toBe('assets/Images/resume-latex-studio.svg');
   });
 
-  it('links Guardian Card to its source repository', () => {
+  it('links Guardian Card to its live website', () => {
     const project = projects.find(({ title }) => title === 'Guardian Card');
 
-    expect(project?.href).toBe('https://github.com/madhurpatil-dev/guardian-card');
+    expect(project?.href).toBe('https://guardiancard.netlify.app');
     expect(project?.image).toBe('assets/Images/guardian-card.svg');
     expect(project?.tags).toContain('Angular');
+  });
+
+  it('does not feature Vehicle Price Prediction', () => {
+    expect(projects.some(({ title }) => title === 'Vehicle Price Prediction')).toBe(false);
   });
 });

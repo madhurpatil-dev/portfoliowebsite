@@ -229,19 +229,6 @@ export const projects: readonly Project[] = [
   },
   {
     index: '06',
-    kicker: 'MACHINE LEARNING',
-    title: 'Vehicle Price Prediction',
-    description: 'A predictive model for estimating vehicle prices from market features.',
-    tags: ['Python', 'Machine learning'],
-    image: 'assets/Images/vehicleprice.png',
-    imageAlt: 'Preview of Vehicle Price Prediction',
-    previewLabel: 'Visit Vehicle Price Prediction',
-    href: 'https://vehiclepriceprediction.pythonanywhere.com/',
-    action: 'Visit project',
-    compact: true,
-  },
-  {
-    index: '07',
     kicker: 'SOFTWARE LIFECYCLE',
     format: 'WEB APPLICATION',
     title: 'Software Lifecycle Explorer',
@@ -255,7 +242,7 @@ export const projects: readonly Project[] = [
     action: 'Visit project',
   },
   {
-    index: '08',
+    index: '07',
     kicker: 'CAREER TOOLS',
     format: 'WEB APPLICATION',
     title: 'Resume LaTeX Studio',
@@ -269,7 +256,7 @@ export const projects: readonly Project[] = [
     action: 'Visit project',
   },
   {
-    index: '09',
+    index: '08',
     kicker: 'PERSONAL SAFETY',
     format: 'WEB APPLICATION',
     title: 'Guardian Card',
@@ -278,9 +265,9 @@ export const projects: readonly Project[] = [
     tags: ['Angular', 'TypeScript', 'Web Crypto'],
     image: 'assets/Images/guardian-card.svg',
     imageAlt: 'Illustration of the Guardian Card emergency card and QR code',
-    previewLabel: 'View Guardian Card on GitHub',
-    href: 'https://github.com/madhurpatil-dev/guardian-card',
-    action: 'View on GitHub',
+    previewLabel: 'Visit Guardian Card',
+    href: 'https://guardiancard.netlify.app',
+    action: 'Visit project',
   },
 ];
 
