@@ -8,9 +8,8 @@
   height: 3rem;
   place-items: center;
   padding: 0;
-  border: 1px solid var(--line-strong);
-  border-radius: 50%;
-  background: var(--accent-dark);
+  border: 1px solid var(--line);
+  background: var(--accent);
   box-shadow: var(--shadow-soft);
   color: var(--button-ink);
   opacity: 0;
@@ -29,7 +28,7 @@
 }
 
 .back-to-top:hover {
-  background: var(--accent);
+  background: var(--accent-dark);
 }
 
 .back-to-top[aria-hidden='true'] {
