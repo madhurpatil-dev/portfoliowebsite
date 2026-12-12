@@ -53,6 +53,7 @@
   padding: 0.35rem;
   background: var(--surface);
   object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.35)) brightness(1.15);
 }
 
 .experience-content ul:not(.experience-tags) {
