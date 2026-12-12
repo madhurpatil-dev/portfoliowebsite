@@ -18,7 +18,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.7rem;
-  font: 600 0.93rem/1 var(--font-display);
+  font: 600 0.93rem/1 var(--font-body);
   letter-spacing: -0.02em;
 }
 
@@ -38,16 +38,15 @@
   width: 2.25rem;
   height: 2.25rem;
   place-items: center;
-  border: 1px solid var(--line-strong);
-  border-radius: 50%;
-  color: var(--accent-dark);
+  border: 1px solid var(--line);
+  color: var(--accent);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: -0.04em;
 }
 
 .brand-period {
-  color: var(--warm);
+  color: var(--muted);
 }
 
 .nav-menu {
@@ -64,7 +63,7 @@
 }
 
 .nav-menu > a:hover {
-  color: var(--accent-dark);
+  color: var(--accent);
 }
 
 .nav-menu .nav-contact {
@@ -72,14 +71,13 @@
   align-items: center;
   gap: 0.55rem;
   padding: 0.64rem 0.9rem;
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
   color: var(--ink);
 }
 
 .nav-menu .nav-contact:hover {
   border-color: var(--accent);
-  color: var(--accent-dark);
+  color: var(--accent);
 }
 
 .icon-button {
@@ -89,7 +87,6 @@
   place-items: center;
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 50%;
   background: transparent;
   color: var(--ink-soft);
 }
@@ -140,7 +137,6 @@
     gap: 0.15rem;
     padding: 0.65rem;
     border: 1px solid var(--line);
-    border-radius: var(--radius-md);
     background: var(--page);
     box-shadow: var(--shadow-soft);
   }

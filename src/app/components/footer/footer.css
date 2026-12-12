@@ -1,6 +1,6 @@
 .site-footer {
-  background: #101614;
-  color: #c4cfca;
+  background: var(--ink);
+  color: var(--ink-soft);
 }
 
 .footer-inner {
@@ -11,7 +11,7 @@
   align-items: center;
   margin: 0 auto;
   gap: 1rem;
-  border-top: 1px solid rgba(232, 241, 233, 0.15);
+  border-top: 1px solid var(--line);
   font-size: var(--text-xs);
 }
 
@@ -20,13 +20,13 @@
   align-items: center;
   gap: 0.7rem;
   justify-self: start;
-  color: #eff1e9;
+  color: var(--accent);
   text-decoration: none;
 }
 
 .footer-brand:hover,
 .footer-brand:focus-visible {
-  color: #b7dfc0;
+  color: var(--accent);
 }
 
 .footer-message {
@@ -42,9 +42,8 @@
   width: 2.25rem;
   height: 2.25rem;
   place-items: center;
-  border: 1px solid rgba(232, 241, 233, 0.25);
-  border-radius: 50%;
-  color: #b7dfc0;
+  border: 1px solid var(--line);
+  color: var(--accent);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: -0.04em;

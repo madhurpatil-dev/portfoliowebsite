@@ -21,7 +21,7 @@
 .about-copy .about-lead {
   margin-bottom: 1rem;
   color: var(--ink);
-  font: 500 clamp(1.4rem, 2.5vw, 2.1rem)/1.4 var(--font-display);
+  font: 500 clamp(1.4rem, 2.5vw, 2.1rem)/1.4 var(--font-body);
   letter-spacing: -0.04em;
 }
 
