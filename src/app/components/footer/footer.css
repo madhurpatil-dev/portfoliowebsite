@@ -1,5 +1,5 @@
 .site-footer {
-  background: var(--ink);
+  background: var(--page);
   color: var(--ink-soft);
 }
 
@@ -20,13 +20,13 @@
   align-items: center;
   gap: 0.7rem;
   justify-self: start;
-  color: var(--accent);
+  color: var(--ink);
   text-decoration: none;
 }
 
 .footer-brand:hover,
 .footer-brand:focus-visible {
-  color: var(--accent);
+  color: var(--accent-dark);
 }
 
 .footer-message {
@@ -43,7 +43,7 @@
   height: 2.25rem;
   place-items: center;
   border: 1px solid var(--line);
-  color: var(--accent);
+  color: var(--accent-dark);
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: -0.04em;
